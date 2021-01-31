@@ -2,5 +2,4 @@
 
 ### For developers
 
-- [Useful Git commands](asd)
-- []
+- [Useful Git commands](https://github.com/echo-webkom/echo.uib.no/wiki/Useful-Git-commands)
