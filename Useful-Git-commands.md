@@ -4,6 +4,16 @@ Pulling the newest changes prevents you from working on old versions of the repo
 
 `git pull`
 
+`git checkout tag-name/name-of-branch`
+
+`rm -rf node_modules`
+
+`yarn cache clean`
+
+`yarn`
+
+You should also clean up your dependencies if you have pulled in any new updates.
+
 # Creating and checking out a new branch
 
 When creating a new branch its important to use the correct 'tag', and to name the branch appropriately.
@@ -24,8 +34,11 @@ When checking out an existing branch, you should always clean up your dependenci
 This prevents weird runtime or build errors.
 
 `git checkout tag-name/name-of-branch`
+
 `rm -rf node_modules`
+
 `yarn cache clean`
+
 `yarn`
 
 # Checking the latest commits and commit messages
