@@ -18,6 +18,8 @@ When creating a new branch its important to use the correct 'tag', and to name t
 - When developing a new feature, use `feature/name-of-branch`
 - When quickly fixing a bug in develop, use `hotfix/name-of-branch`
 
+First you create and checkout the branch.
+
 `git checkout -b tag-name/name-of-branch`
 
 When you want to push this new branch to 'upstream' (in our case to the repository you see on Github), you need to make a branch on the upstream version of the repository.
@@ -28,10 +30,12 @@ If the branch already exists upstream, you would only need to type `git push`.
 
 # Checking out an existing branch
 
-When checking out an existing branch, you should always clean up your dependencies.
-This prevents weird runtime or build errors.
+First you checkout the desired branch.
 
 `git checkout tag-name/name-of-branch`
+
+When checking out an existing branch, you should always clean up your dependencies.
+This prevents weird runtime or build errors.
 
 `rm -rf node_modules`
 
