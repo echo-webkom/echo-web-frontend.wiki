@@ -4,15 +4,13 @@ Pulling the newest changes prevents you from working on old versions of the repo
 
 `git pull`
 
-`git checkout tag-name/name-of-branch`
+You should also clean up your dependencies if you have pulled in any new updates.
 
 `rm -rf node_modules`
 
 `yarn cache clean`
 
 `yarn`
-
-You should also clean up your dependencies if you have pulled in any new updates.
 
 # Creating and checking out a new branch
 
