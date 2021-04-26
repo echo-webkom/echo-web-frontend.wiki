@@ -16,6 +16,17 @@ Alt av innhold du ser på nettsiden er komponenter; navigasjonsmenyen, området 
 Alle disse komponentene kan ha egen *logikk*, altså at de kan få input og tilpasse seg deretter.
 Muligheten til å gjøre alt dette får vi av **React**.
 
+### TypeScript
+
+**TypeScript** er et utvidelse av vanlig JavaScript, og gir oss muligheten til å bruke *typer*.
+Dette er programmeringsspråket all koden vår er skrevet i, mens f.eks. **React** er bare et bibliotek med ekstra funksjonalitet.
+
+Tvungen bruk av typer gjør at koden vår er *typesikker* (at alle typer er den typen de skal være), som gjør det mye lettere
+å finne bugs i koden.
+**TypeScript** kan virke litt streng og kjip i blant, men det er for våres eget beste!
+
+Du kan lese mer om **TypeScript** på deres [hjemmeside](https://www.typescriptlang.org).
+
 ### Contentful
 
 Dette er hvor vi lagrer all informasjon om f.eks. innlegg, arrangementer, medlemmer av undergrupper, osv...
