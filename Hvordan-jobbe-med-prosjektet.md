@@ -2,17 +2,33 @@
 
 ## Oppsett av prosjektet
 
-1. *Klon* (last ned en kopi) repositoryet.
+1. *Klon* (last ned en kopi) repositoriet.
 Dette gjør du ved å kjøre `git clone git@github.com:echo-webkom/echo-web-frontend` i terminalen.
 
 2. Etter du har gjort dette, kan du navigere deg til prosjektmappen (om du fortsatt er i terminalen gjør du dette med `cd echo-web-frontend`). Deretter må du installere 'dependencies'. Dette er eksterne bibliotek og kode som prosjektet trenger for å kjøre. Vi bruker [**yarn**](https://yarnpkg.org) som vår 'package manager' (verktøy som holder styr på dependencies). Følg instruksene på deres sider for å installere **yarn**. Installer dependencies ved å kjøre `yarn` i samme mappe som prosjektet.
 
 3. Deretter kan du kjøre `yarn dev` for starte en lokal server som viser nettsiden. Gå inn på https://localhost:3000 i en nettleser for å få opp nettsiden.
 
-
 ## Git og Github
 
-### ALTTID HUSK Å 'PULL' FØR DU GJØR NOE
+### Git Flow
+
+I alle Webkom sine prosjekter følger vi (litt løst), en modell som heter *Git Flow*.
+Dette er en måte å strukturere branches på med Git for å gi best mulig arbeidsflyt og minst mulig merge-konflikter.
+
+<img alt="Git Flow-diagram" src="https://jeffkreeftmeijer.com/images/gitflow.gif" width="600" />
+
+Hvordan branches fungerer i Git Flow, kort oppsumert:
+- `master`: koden som er ute i *prod* (kort produksjon/production), altså all kode som er live på, i dette tilfelle, [echo.uib.no](https://echo.uib.no).
+- `develop`: koden som blir jobbet på, men ikke er helt klar for prod enda. Dette er *default branch'en*.
+- `feature/*`: forskjellig funksjonalitet som blir jobbet på. Disse branchene blir merget inn i `develop` når funksjonaliteten er ferdig utviklet.
+- `fix/*`: samme som `feature/*`, bare for bugfiksing o.l.
+- `hotfix/*`: kritiske oppdateringer av koden som må rett inn i `master` så fort som mulig. Disse branchene **skal** også merges inn i `develop` slik at `develop` også har de seneste oppdateringene.
+- `release`: Denne brukes ikke i noen av våre prosjekter per nå, men er egentlig dit kode fra `develop` skal før den merges inn i `master`. Idéen bak det er at det kan hende man må fikse eventuelle småting eller teste litt ekstra før ting går ut i prod.
+
+Om du vil lese mer om **Git Flow**, sjekk ut [denne](https://nvie.com/posts/a-successful-git-branching-model/) artikkelen.
+
+### ALTTID HUSK Å 'PULL' FØR DU GJØR NOE SOM HELST
 
 Ved å 'pulle' (hente ned) de nyeste endringene i repoet, forhindrer du at du jobber med gammel kode.
 Gjør dette ved å kjøre `git pull` i terminalen.
@@ -26,7 +42,7 @@ Dette kan du fikse ved å kjøre `yarn`.
 
 1. Finn ut om du er på standard-branchen (`develop`), ved å kjøre `git branch`. Dersom du ikke er det, kan du kjøre `git checkout develop`, for å komme deg dit.
 
-2. Om du skal utvikle ny funksjonalitet, kaller du den nye branchen din for `feature/det-du-skal-utvikle`. Om du skal fikse en bug, kaller du den nye branchen din for `fix/bugen-du-skal-fikse`. For å lage og komme deg til en ny branch, kan du skrive `git checkout -b feature/ny-kul-funskjonalitet`.
+2. Om du skal utvikle ny funksjonalitet, kaller du den nye branchen din for f.eks. `feature/det-du-skal-utvikle`. Om du skal fikse en bug, kaller du den nye branchen din for f.eks. `fix/bugen-du-skal-fikse`. Prøv å finn på et deskriptivt og kort navn på branchen. For å lage og komme deg til en ny branch, kan du skrive f.eks. `git checkout -b feature/ny-kul-funskjonalitet`.
 
 Når du har gjort dette, kan du begynne å skrive kode!
 
@@ -53,4 +69,4 @@ Du kan lagre så mange commits du vil lokalt, men ofte vil man få de opp på Gi
 
 2. For å 'pushe' (laste opp) de nyeste commitsene vi har lokalt til GitHub, kan vi da kjøre `git push --set-upstream origin feature/new-bedreps-form`
 
-Dersom du ikke får opp noen feilmeldinger, burde du nå kunne se den nye branchen din [her](https://github.com/echo-webkom/echo-web-backend/branches)! 
+Dersom du ikke får opp noen feilmeldinger, burde du nå kunne se den nye branchen din [her](https://github.com/echo-webkom/echo-web-frontend/branches)! 
