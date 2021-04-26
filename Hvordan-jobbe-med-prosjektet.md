@@ -1,5 +1,3 @@
-# Hvordan jobbe med prosjektet
-
 ## Oppsett av prosjektet
 
 1. *Klon* (last ned en kopi) repositoriet.
