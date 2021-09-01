@@ -3,7 +3,7 @@
 1. *Klon* (last ned en kopi) repositoriet.
 Dette gjør du ved å kjøre `git clone git@github.com:echo-webkom/echo-web-frontend` i terminalen.
 
-2. Etter du har gjort dette, kan du navigere deg til prosjektmappen (om du fortsatt er i terminalen gjør du dette med `cd echo-web-frontend`). Deretter må du installere 'dependencies'. Dette er eksterne bibliotek og kode som prosjektet trenger for å kjøre. Vi bruker [**yarn**](https://yarnpkg.org) som vår 'package manager' (verktøy som holder styr på dependencies). Følg instruksene på deres sider for å installere **yarn**. Installer dependencies ved å kjøre `yarn` i samme mappe som prosjektet.
+2. Etter du har gjort dette, kan du navigere deg til prosjektmappen (om du fortsatt er i terminalen gjør du dette med `cd echo-web-frontend`). Deretter må du installere 'dependencies'. Dette er eksterne bibliotek og kode som prosjektet trenger for å kjøre. Vi bruker [**yarn**](https://yarnpkg.org) som vår 'package manager' (verktøy som holder styr på dependencies). Følg instruksene på deres sider for å installere **yarn**. Installer dependencies ved å kjøre kommandoen `yarn` i samme mappe som prosjektet.
 
 3. Deretter kan du kjøre `yarn dev` for starte en lokal server som viser nettsiden. Gå inn på https://localhost:3000 i en nettleser for å få opp nettsiden.
 
