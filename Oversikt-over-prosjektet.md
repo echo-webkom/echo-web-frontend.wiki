@@ -33,7 +33,7 @@ Dette er hvor vi lagrer all informasjon om f.eks. innlegg, arrangementer, medlem
 
 **Contentful** er det som kalles en *CMS* (content management system), altså en måte å administrere innhold på nettsiden.
 
-**Contentful** gir oss en fin og veldig brukervennlig [nettside](https://app.contentful.com) der man kan lett kan publisere f.eks. nye innlegg på nettsiden uten måtte kunne noe JavaScript, React eller kunne programmere i det hele tatt.
+**Contentful** gir oss en fin og veldig brukervennlig [nettside](https://app.contentful.com) der man kan lett kan publisere f.eks. nye innlegg på nettsiden uten å måtte kunne noe JavaScript, React eller kunne programmere i det hele tatt.
 
 
 ### Next.js
