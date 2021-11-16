@@ -27,13 +27,13 @@ Tvungen bruk av typer gjør at koden vår er *typesikker* (at alle typer er den 
 
 Du kan lese mer om **TypeScript** på deres [hjemmeside](https://www.typescriptlang.org).
 
-### Contentful
+### Sanity
 
 Dette er hvor vi lagrer all informasjon om f.eks. innlegg, arrangementer, medlemmer av undergrupper, osv...
 
-**Contentful** er det som kalles en *CMS* (content management system), altså en måte å administrere innhold på nettsiden.
+**Sanity** er det som kalles en *CMS* (content management system), altså en måte å administrere innhold på nettsiden.
 
-**Contentful** gir oss en fin og veldig brukervennlig [nettside](https://app.contentful.com) der man kan lett kan publisere f.eks. nye innlegg på nettsiden uten å måtte kunne noe JavaScript, React eller kunne programmere i det hele tatt.
+**Sanity** gir oss en fin og veldig brukervennlig [nettside](https://echo-uib.sanity.studio) der man kan lett kan publisere f.eks. nye innlegg på nettsiden uten å måtte kunne noe JavaScript, React eller kunne programmere i det hele tatt.
 
 
 ### Next.js
@@ -45,7 +45,7 @@ Dette er fordi vi bruker (enda) et JavaScript-bibliotek som heter **Next.js**.
 Kort oppsumert betyr dette at serveren vår gjør mye av arbeidet med å kjøre all JavaScript-koden vår på forhånd,
 slik at når brukeren går inn på nettsiden er alt innholdet allerede hentet fram og optimalisert av **Next.js**.
 
-Hver gang det blir gjort endringer i **Contentful**, vil **Next.js**-serveren vår hente ut et visst antall av de siste innleggene, arrangementene osv..., og lage en *statisk* (uten React-logikk) versjon av disse sidene.
+Hver gang det blir gjort endringer i **Sanity**, vil **Next.js**-serveren vår hente ut et visst antall av de siste innleggene, arrangementene osv..., og lage en *statisk* (uten React-logikk) versjon av disse sidene.
 
 Dermed vil veldig lite JavaScript-kode kjøre i brukeren sin nettleser, og sidene vil lastes inn lynraskt.
 
