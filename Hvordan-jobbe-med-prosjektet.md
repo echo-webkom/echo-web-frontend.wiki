@@ -9,10 +9,12 @@ Dette gjør du ved å kjøre `git clone git@github.com:echo-webkom/echo-web-fron
 
 ## Git og Github
 
-### Git Flow
+I Webkom sine prosjekter bruker vi litt forskjellige måter for å strukturere branches i Git:
+- Backend bruker **Git Flow**.
+- Frontend og CMS bruker **Continuous Integration**.
 
-I alle Webkom sine prosjekter følger vi (litt løst), en modell som heter *Git Flow*.
-Dette er en måte å strukturere branches på med Git for å gi best mulig arbeidsflyt og minst mulig merge-konflikter.
+### Backend (Git Flow)
+Git Flow er en måte å strukturere branches på med Git for å gi best mulig arbeidsflyt og minst mulig merge-konflikter.
 
 <img alt="Git Flow-diagram" src="https://jeffkreeftmeijer.com/images/gitflow.gif" width="600" />
 
@@ -25,6 +27,14 @@ Hvordan branches fungerer i Git Flow, kort oppsumert:
 - `release`: Denne brukes ikke i noen av våre prosjekter per nå, men er egentlig dit kode fra `develop` skal før den merges inn i `master`. Idéen bak det er at det kan hende man må fikse eventuelle småting eller teste litt ekstra før ting går ut i prod.
 
 Om du vil lese mer om **Git Flow**, sjekk ut [denne](https://nvie.com/posts/a-successful-git-branching-model/) artikkelen.
+
+### Continuous Integration (Frontend og CMS)
+
+Med denne modellen (også kalt CI), fjerner man `develop` og alle endringer går rett til `master`.
+Altså har vi **tre** forskjellige typer branches:
+- `master`: koden som er ute i *prod* (kort produksjon/production), altså all kode som er live på, i dette tilfelle, [echo.uib.no](https://echo.uib.no). All kode fra andre branches merges inn i denne.
+- `feature/*`: forskjellig funksjonalitet som blir jobbet på. Disse branchene blir merget inn i `master` når funksjonaliteten er ferdig utviklet.
+- `fix/*`: samme som `feature/*`, bare for bugfiksing o.l.
 
 ### ALTTID HUSK Å 'PULL' FØR DU GJØR NOE SOM HELST
 
