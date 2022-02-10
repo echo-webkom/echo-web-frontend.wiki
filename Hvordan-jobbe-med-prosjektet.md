@@ -16,7 +16,7 @@ I Webkom sine prosjekter bruker vi litt forskjellige måter for å strukturere b
 ### Backend (Git Flow)
 Git Flow er en måte å strukturere branches på med Git for å gi best mulig arbeidsflyt og minst mulig merge-konflikter.
 
-<img alt="Git Flow-diagram" src="https://jeffkreeftmeijer.com/images/gitflow.gif" width="600" />
+<img alt="Git Flow-diagram" src="https://jeffkreeftmeijer.com/images/gitflow.gif" width="400" />
 
 Hvordan branches fungerer i Git Flow, kort oppsumert:
 - `master`: koden som er ute i *prod* (kort produksjon/production), altså all kode som er live på, i dette tilfelle, [echo.uib.no](https://echo.uib.no).
@@ -30,9 +30,9 @@ Om du vil lese mer om **Git Flow**, sjekk ut [denne](https://nvie.com/posts/a-su
 
 ### Continuous Integration (Frontend og CMS)
 
-Med denne modellen (også kalt CI), fjerner man `develop` og alle endringer går rett til `master`.
+Med denne modellen (også kalt CI), fjerner man `develop` og alle endringer går rett til hovedbranchen (gjerne `master`).
 Altså har vi **tre** forskjellige typer branches:
-- `master`: koden som er ute i *prod* (kort produksjon/production), altså all kode som er live på, i dette tilfelle, [echo.uib.no](https://echo.uib.no). All kode fra andre branches merges inn i denne.
+- `master` (eller `production` i CMS): koden som er ute i *prod* (kort produksjon/production), altså all kode som er live. All kode fra andre branches merges inn i denne.
 - `feature/*`: forskjellig funksjonalitet som blir jobbet på. Disse branchene blir merget inn i `master` når funksjonaliteten er ferdig utviklet.
 - `fix/*`: samme som `feature/*`, bare for bugfiksing o.l.
 
@@ -48,7 +48,7 @@ Dette kan du fikse ved å kjøre `yarn`.
 
 ### Jeg skal jobbe på ny funksjonalitet/fikse en bug.
 
-1. Finn ut om du er på standard-branchen (`develop`), ved å kjøre `git branch`. Dersom du ikke er det, kan du kjøre `git checkout develop`, for å komme deg dit.
+1. Finn ut om du er på standard-branchen (`master` for frontend, `develop` for backend eller `production` for CMS), ved å kjøre `git branch`. Dersom du ikke er det, kan du kjøre `git checkout branch_navn_her`, for å komme deg dit.
 
 2. Om du skal utvikle ny funksjonalitet, kaller du den nye branchen din for f.eks. `feature/det-du-skal-utvikle`. Om du skal fikse en bug, kaller du den nye branchen din for f.eks. `fix/bugen-du-skal-fikse`. Prøv å finn på et deskriptivt og kort navn på branchen. For å lage og komme deg til en ny branch, kan du skrive f.eks. `git checkout -b feature/ny-kul-funskjonalitet`.
 
@@ -59,7 +59,7 @@ Når du har gjort dette, kan du begynne å skrive kode!
 Først må du 'committe' (lagre) endringene dine lokalt.
 
 **NB**
-Ikke commit direkte til `develop` eller `master` branchene!
+Ikke commit direkte til `develop`, `master` eller `production` branchene!
 Før du committer, sjekk hvilken branch du er på ved å kjøre `git branch`.
 Er du på feil branch, kan du kjøre `git checkout navn-på-branch` for å komme deg til en annen branch.
 
@@ -77,4 +77,17 @@ Du kan lagre så mange commits du vil lokalt, men ofte vil man få de opp på Gi
 
 2. For å 'pushe' (laste opp) de nyeste commitsene vi har lokalt til GitHub, kan vi da kjøre `git push --set-upstream origin feature/new-bedreps-form`
 
-Dersom du ikke får opp noen feilmeldinger, burde du nå kunne se den nye branchen din [her](https://github.com/echo-webkom/echo-web-frontend/branches)! 
+Dersom du ikke får opp noen feilmeldinger, burde du nå kunne se den nye branchen din [her](https://github.com/echo-webkom/echo-web-frontend/branches)!
+
+
+### Jeg har laget en pull request, men branchen min er 'out-of-date'. Hva gjør jeg?
+
+Om du får opp dette:
+
+![out of date](https://user-images.githubusercontent.com/6639323/46526805-9f1a9c80-c88f-11e8-9361-e92f9213bc12.png)
+
+#### IKKE trykk på *Update branch*.
+
+Dette betyr at du ikke har alle de nyeste commits'ene fra branchen du vil merge inn i.
+
+Du kan kommentere `/rebase` på pull requesten for å fikse dette. Branchen din vil da automatisk bli oppdatert.
